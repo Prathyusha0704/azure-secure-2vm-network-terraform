@@ -18,7 +18,7 @@ Windows VM1 → SSH → Ubuntu VM2 (Private Server)
 
 - Microsoft Azure
 - Terraform
-- Windows Server
+- Windows Server(Public IP)
 - Ubuntu 22.04
 - Virtual Network (VNet)
 - Subnets
